@@ -5,7 +5,7 @@ Enable user input simulation from the extension's options and install the
 [client app](https://github.com/dessant/buster-client#readme) to reduce
 the chance of a temporary block in the future.
 
-You may try to clear your browsing data and change your IP address
+You can try to clear your browsing data and change your IP address
 to bypass the current block. The block could also be lifted on its own
 after a couple of days. Solving visual challenges as needed, and being signed
 in to a Google account while browsing the web, could also help increase
