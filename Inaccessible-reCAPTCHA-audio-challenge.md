@@ -17,7 +17,7 @@ If you cannot access the audio challenge by clicking on the headphone icon,
 the extension won't be able to solve the challenge either.
 
 The issue of inaccessible reCAPTCHA audio challenges is also documented
-in a [W3C note](https://www.w3.org/TR/turingtest/) that presents
-an extensive list of reCAPTCHA alternatives.
+in a [W3C note](https://www.w3.org/TR/turingtest/#the-google-recaptcha)
+that presents an extensive list of reCAPTCHA alternatives.
 
 > Most disappointingly, it now appears that audio CAPTCHAs previously available with v2 implementations are now sometimes no longer being provided. Instead users see a message that reads: "Your computer or network may be sending automated queries. To protect our users, we can't process your request right now." Users who have depended on audio CAPTCHA alternatives, who have previously been able to function with reCAPTCHA v2, are thus suddenly and seemingly capriciously locked out and denied service on sites still using V2.
