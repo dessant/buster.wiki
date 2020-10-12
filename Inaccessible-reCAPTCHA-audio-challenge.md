@@ -3,7 +3,7 @@ a reCAPTCHA audio challenge.
 
 Visit the extension's options and install the
 [client app](https://github.com/dessant/buster-client#readme) to simulate
-user interactions and reduce the occurrence of temporary blocks.
+user interactions and minimize the risk of a temporary block.
 
 You can try to clear your browsing data and change your IP address
 to bypass the current block. The block could also be lifted on its own
