@@ -1,19 +1,19 @@
 You may experience a temporary block when trying to access or solve
 a reCAPTCHA audio challenge.
 
-Enable user input simulation from the extension's options and install the
-[client app](https://github.com/dessant/buster-client#readme) to reduce
-the chance of a temporary block in the future.
+Visit the extension's options and install the
+[client app](https://github.com/dessant/buster-client#readme) to simulate
+user interactions and reduce the chance of a temporary block in the future.
 
 You can try to clear your browsing data and change your IP address
 to bypass the current block. The block could also be lifted on its own
 after a couple of days. Solving visual challenges as needed, and being signed
-in to a Google account while browsing the web, could also help increase
+in with a Google account while browsing the web, could also help increase
 your trust score, and give you access to the audio challenge.
 
 Ultimately, there is no reliable way to bypass a temporary block,
 and you may experience it regardless of your use of the extension.
-If you cannot access the audio challenge by clicking on the headphone icon,
+If you cannot access the audio challenge by clicking on the headphone button,
 the extension won't be able to solve the challenge either.
 
 The issue of inaccessible reCAPTCHA audio challenges is also documented
