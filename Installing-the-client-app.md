@@ -24,10 +24,10 @@ Follow the instructions from the browser window that appears
 to complete the installation.
 
 The client app is not compatible with browsers that were installed
-using Snap or Flatpak, and the installation will fail.
+using Snap or Flatpak.
 
-Mouse movements are not supported on Wayland, though the extension does switch
-to keyboard navigation if the solver button is activated with the keyboard.
+Mouse movements are not supported on Wayland, though keyboard navigation
+can be enabled from the extension's options.
 
 ## macOS
 
@@ -57,6 +57,6 @@ or execute it from Terminal.
 Follow the instructions from the browser window that appears
 to complete the installation.
 
-Go to System Preferences > Security & Privacy > Privacy > Accessibility,
+Go to `System Preferences` > `Security & Privacy` > `Privacy` > `Accessibility`,
 and allow the browser to control your computer in order to enable
 the client app to control your mouse and keyboard.
