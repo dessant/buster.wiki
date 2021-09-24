@@ -1,9 +1,3 @@
-# Title
-
-Home
-
-# Content
-
 ### Guides
 
 - [Building the extension on Ubuntu](https://github.com/dessant/buster/wiki/Building-the-extension-on-Ubuntu)
