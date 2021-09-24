@@ -1,4 +1,4 @@
-Wit.ai is a free service provided by Facebook that enables you to solve audio challenges. The following guide will help you to configure the extension to use this service.
+Wit.ai is a free service that enables you to solve audio challenges. The following guide will help you to configure the extension to use this service.
 
 ## Get an API key
 
