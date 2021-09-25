@@ -10,7 +10,7 @@ IBM Watson Speech to Text is a service with a free tier that enables you to solv
 ## Configure the extension
 
 1. Open the extension's options
-1. Under `Speech service` select `IBM Watson Speech to Text API`
+1. Under `Speech service` select `IBM Watson Speech to Text`
 1. Under `API location` select the location of the service you have created
 1. Paste the API key you have previously copied from IBM Cloud into the `API key` field
 
