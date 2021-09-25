@@ -12,7 +12,7 @@ Wit.ai is a free service that enables you to solve audio challenges. The followi
 ## Configure the extension
 
 1. Open the extension's options
-1. Under `Speech service` select `Wit Speech API`
+1. Under `Speech service` select `Wit.ai`
 1. Under `API language` select the language you have picked for the Wit.ai app, then press `ADD API`
 1. Paste the API key you have previously copied from Wit.ai into the `API key: <language>` field
 
