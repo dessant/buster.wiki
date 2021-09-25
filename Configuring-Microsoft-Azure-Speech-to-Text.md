@@ -3,9 +3,8 @@ Microsoft Azure Speech to Text is a service with a free tier that enables you to
 ## Get an API key
 
 1. Go to [Microsoft Azure](https://azure.microsoft.com/en-us/) and sign up for free with your Microsoft account, you may need to add a credit card to activate the account
-1. Go to [Create](https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices) to create a new speech service
-1. Give the service a unique name, select a location, select the free pricing tier, and create a new resource group, such as `cognitive-services`, then click on `Create` and wait for the resource to be created
-1. Go to [Cognitive Services](https://portal.azure.com/#blade/Microsoft_Azure_ProjectOxford/CognitiveServicesHub/SpeechServices) and click on the newly created resource
+1. Go to [Create](https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices) to create a new speech service, give the service a unique name, select a location, select the free pricing tier, and create a new resource group, such as `cognitive-services`, then click on `Create` and wait for the service to be created
+1. Go to [Cognitive Services](https://portal.azure.com/#blade/Microsoft_Azure_ProjectOxford/CognitiveServicesHub/SpeechServices) and click on the newly created service
 1. Go to `Keys and Endpoint` and click on `Show Keys`
 1. Copy the first displayed key, this is the API key
 
