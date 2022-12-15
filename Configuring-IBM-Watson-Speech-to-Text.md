@@ -3,15 +3,14 @@ IBM Watson Speech to Text is a service with a free tier that enables you to solv
 ## Get an API key
 
 1. Go to [IBM Cloud](https://cloud.ibm.com/registration), create an account and log in
-1. Go to [Speech to Text](https://cloud.ibm.com/catalog/services/speech-to-text), select a location for the service and click on `Create`
-1. After the service is created, go to `Service credentials` and expand the `Auto-generated service credentials` item by clicking on the `∨` button
-1. Copy the value of `apiKey` without quotes, this is the API key
+1. Go to [Speech to Text](https://cloud.ibm.com/catalog/services/speech-to-text), select a location for the service, select the free pricing plan, and accept the terms of service, then click on `Create`
+1. After the service is created, go to `Manage` and click on `Show credentials`
+1. Copy the displayed API key and API endpoint URL
 
 ## Configure the extension
 
 1. Open the extension's options
-1. Under `Speech service` select `IBM Watson Speech to Text`
-1. Under `API location` select the location of the service you have created
-1. Paste the API key you have previously copied from IBM Cloud into the `API key` field
+1. Under `Speech recognition` select `IBM Watson Speech to Text`
+1. Paste the API endpoint and API key you have previously copied from IBM Cloud into their respective fields
 
 The extension is ready to use, and the options page can now be closed.
