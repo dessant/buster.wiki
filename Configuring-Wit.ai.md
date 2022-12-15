@@ -3,17 +3,17 @@ Wit.ai is a free service that enables you to solve audio challenges. The followi
 ## Get an API key
 
 1. Go to [wit.ai](https://wit.ai)
-1. Press `Continue With Facebook` and connect to Wit.ai with your Facebook account
+1. Press `Continue With Facebook` and connect to Wit.ai with a Facebook account
 1. Go to [wit.ai/apps](https://wit.ai/apps) and click on `New App`
 1. Choose a name and select a language (English works best), set the app visibility to private, then press `Create`
 1. Go to `Management` > `Settings` (`https://wit.ai/apps/<App ID>/settings`)
-1. Under the `Client Access Token` section click on the token to copy it, this is the API key
+1. Copy the API key from the `Client Access Token` section
 
 ## Configure the extension
 
 1. Open the extension's options
-1. Under `Speech service` select `Wit.ai`
-1. Under `API language` select the language you have picked for the Wit.ai app, then press `ADD API`
+1. Under `Speech recognition` select `Wit.ai`
+1. Under `API language` select the language you have picked for the Wit.ai app, then press `Add API`
 1. Paste the API key you have previously copied from Wit.ai into the `API key: <language>` field
 
 The extension is ready to use, and the options page can now be closed.
