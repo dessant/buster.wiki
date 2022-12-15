@@ -1,26 +1,26 @@
-This guide has been tested on Windows 10 64-bit, version 1903,
+This guide has been tested on Windows 10 Pro 64-bit, version 22H2,
 with Command Prompt and PowerShell.
 
 ## Preparing the Environment
 
-The build dependencies can be installed with Chocolatey, follow
-[this](https://chocolatey.org/install) guide to set it up.
-Alternatively, download and install the listed dependencies
-from their official sources.
+The build dependencies can be installed with winget, follow
+[this](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
+guide to set it up. Alternatively, download and install
+the listed dependencies from their official sources.
 
-Open the console as an administrator, install
-Git, Node.js and Yarn with Chocolatey.
+Open the console as the current user, install
+Git and Node.js with winget.
 
 ```shell
-choco install git -y --version 2.28.0
-choco install nodejs-lts -y --version 12.18.4
-choco install yarn -y --version 1.22.4
+winget install -e -s winget --id Git.Git --version 2.38.1
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 18.12.1
 ```
 
-Open the console as the current user, check the installed build dependencies.
+Close and reopen the console as the current user,
+check the installed build dependencies.
 
 ```shell
-git --version && node --version && yarn --version
+git --version && node --version
 ```
 
 ## Building the Extension
@@ -29,7 +29,7 @@ The build process consists of cloning the repository,
 installing the dependencies, and building the extension.
 
 Open the console as the current user,
-build the extension for the intended browsers.
+build the extension for the intended browser.
 
 ```shell
 # clone repository (replace <version>)
@@ -37,19 +37,19 @@ git clone --depth 1 --branch v<version> https://github.com/dessant/buster.git
 cd buster
 
 # install dependencies
-yarn
+npm install --legacy-peer-deps
 
 # build for Chrome
-yarn build:prod:zip:chrome
+npm run build:prod:zip:chrome
 
 # build for Edge
-yarn build:prod:zip:edge
+npm run build:prod:zip:edge
 
 # build for Firefox
-yarn build:prod:zip:firefox
+npm run build:prod:zip:firefox
 
 # build for Opera
-yarn build:prod:zip:opera
+npm run build:prod:zip:opera
 ```
 
 The extension will be in the `artifacts\<browser>` folder.
