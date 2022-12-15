@@ -1,3 +1,9 @@
+The client app enables you to simulate user interactions and improves
+the success rate of the extension. Follow the instructions from the extension's
+options to download and install the client app on Windows, Linux and macOS,
+or get the app from [this](https://github.com/dessant/buster-client#readme)
+repository.
+
 ## Windows
 
 Run the downloaded installer by double-clicking on it and follow
@@ -33,7 +39,7 @@ can be enabled from the extension's options.
 
 The downloaded installer must be made executable before running it.
 Open the Terminal app and navigate to the directory where the installer
-is located, then set the executable bit for the file.
+is located (`cd ~/Downloads`), then set the executable bit for the file.
 
 ```shell
 chmod +x buster-client-setup-*
@@ -58,5 +64,5 @@ Follow the instructions from the browser window that appears
 to complete the installation.
 
 Go to `System Preferences` > `Security & Privacy` > `Privacy` > `Accessibility`,
-and allow the browser to control your computer in order to enable
+and allow `buster-client` to control your computer in order to enable
 the client app to control your mouse and keyboard.
