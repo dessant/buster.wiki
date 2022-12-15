@@ -4,7 +4,7 @@ with Command Prompt and PowerShell.
 ## Preparing the Environment
 
 The build dependencies can be installed with winget, follow
-[this](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
+[this](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 guide to set it up. Alternatively, download and install
 the listed dependencies from their official sources.
 
