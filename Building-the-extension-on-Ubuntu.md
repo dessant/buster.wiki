@@ -1,27 +1,23 @@
-This guide has been tested on Ubuntu 20.04, with Bash.
+This guide has been tested on Ubuntu 22.04, with Bash.
 
 ## Preparing the Environment
 
 The following commands can be used to prepare a new Ubuntu instance
 for building the extension.
 
-Open the console, install Git, nvm and Yarn.
+Open the console, install Git and nvm.
 
 ```shell
-sudo apt-get update && sudo apt-get install -y build-essential git
+sudo apt update && sudo apt install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.1/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash
 source ~/.bashrc
-
-wget -qO- https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-sudo apt-get update && sudo apt-get install -y yarn
 ```
 
 Check the installed build dependencies.
 
 ```shell
-git --version && nvm --version && yarn --version
+git --version && nvm --version
 ```
 
 ## Building the Extension
@@ -29,7 +25,7 @@ git --version && nvm --version && yarn --version
 The build process consists of cloning the repository,
 installing the dependencies, and building the extension.
 
-Open the console, build the extension for the intended browsers.
+Open the console, build the extension for the intended browser.
 
 ```shell
 # clone repository (replace <version>)
@@ -40,19 +36,19 @@ cd buster
 nvm install
 
 # install dependencies
-yarn
+npm install --legacy-peer-deps
 
 # build for Chrome
-yarn build:prod:zip:chrome
+npm run build:prod:zip:chrome
 
 # build for Edge
-yarn build:prod:zip:edge
+npm run build:prod:zip:edge
 
 # build for Firefox
-yarn build:prod:zip:firefox
+npm run build:prod:zip:firefox
 
 # build for Opera
-yarn build:prod:zip:opera
+npm run build:prod:zip:opera
 ```
 
 The extension will be in the `artifacts\<browser>` folder.
