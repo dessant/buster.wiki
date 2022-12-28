@@ -45,9 +45,9 @@ is located (`cd ~/Downloads`), then set the executable bit for the file.
 chmod +x buster-client-setup-*
 ```
 
-Gatekeeper may prevent the installer from running,
-because it has not been notarized. Remove the quarantine attribute
-from the installer to bypass the Gatekeeper check.
+The installer has not been notarized, so Gatekeeper may prevent it from running.
+Remove the quarantine attribute from the installer to bypass
+the Gatekeeper check.
 
 ```shell
 sudo xattr -d com.apple.quarantine buster-client-setup-*
