@@ -63,6 +63,6 @@ or execute it from Terminal.
 Follow the instructions from the browser window that appears
 to complete the installation.
 
-Go to `System Preferences` > `Security & Privacy` > `Privacy` > `Accessibility`,
+Go to `System Settings` > `Privacy & Security` > `Privacy` > `Accessibility`,
 and allow `buster-client` to control your computer in order to enable
 the client app to control your mouse and keyboard.
