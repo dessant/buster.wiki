@@ -3,7 +3,7 @@ Wit.ai is a free service that enables you to solve audio challenges. The followi
 ## Get an API key
 
 1. Go to [wit.ai](https://wit.ai)
-1. Press `Continue With Facebook` and connect to Wit.ai with a Facebook account
+1. Press `Continue With Meta` and connect to Wit.ai with a Meta account
 1. Go to [wit.ai/apps](https://wit.ai/apps) and click on `New App`
 1. Choose a name and select a language (English works best), set the app visibility to private, then press `Create`
 1. Go to `Management` > `Settings` (`https://wit.ai/apps/<App ID>/settings`)
