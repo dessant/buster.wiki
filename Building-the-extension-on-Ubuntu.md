@@ -10,7 +10,7 @@ Open the console, install Git and nvm.
 ```shell
 sudo apt update && sudo apt install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 source ~/.bashrc
 ```
 
@@ -32,7 +32,7 @@ Open the console, build the extension for the intended browser.
 git clone --depth 1 --branch v<version> https://github.com/dessant/buster.git
 cd buster
 
-# install Node.js
+# install Node.js version specified in .nvmrc
 nvm install
 
 # install dependencies
