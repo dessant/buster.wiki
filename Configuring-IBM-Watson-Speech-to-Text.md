@@ -2,7 +2,7 @@ IBM Watson Speech to Text is a service with a free tier that enables you to solv
 
 ## Get an API key
 
-1. Go to [IBM Cloud](https://cloud.ibm.com/registration), create an account and log in
+1. Go to [IBM Cloud](https://cloud.ibm.com/registration) and sign up for free, you may need to add a credit card to activate the account
 1. Go to [Speech to Text](https://cloud.ibm.com/catalog/services/speech-to-text), select a location for the service, select the free pricing plan, and accept the terms of service, then click on `Create`
 1. After the service is created, go to `Manage` and click on `Show credentials`
 1. Copy the displayed API key and API endpoint URL
