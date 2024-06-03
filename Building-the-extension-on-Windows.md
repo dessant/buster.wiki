@@ -13,7 +13,7 @@ Git and Node.js with winget.
 
 ```shell
 winget install -e -s winget --id Git.Git
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 20.12.2
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 20.14.0
 ```
 
 Close and reopen the console as the current user,
