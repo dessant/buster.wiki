@@ -1,3 +1,8 @@
+This guide has been tested on Windows 11 Pro, version 25H2,
+with Command Prompt and PowerShell.
+
+## Preparing the Environment
+
 The build dependencies can be installed with winget, follow
 [this](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 guide to set it up. Alternatively, download and install
