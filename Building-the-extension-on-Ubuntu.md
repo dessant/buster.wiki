@@ -36,7 +36,7 @@ cd buster
 nvm install
 
 # install dependencies
-npm ci --legacy-peer-deps
+npm ci
 
 # build for Chrome
 npm run build:prod:zip:chrome
