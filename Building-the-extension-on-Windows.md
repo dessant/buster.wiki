@@ -1,8 +1,3 @@
-This guide has been tested on Windows 11 Pro, version 25H2,
-with Command Prompt and PowerShell.
-
-## Preparing the Environment
-
 The build dependencies can be installed with winget, follow
 [this](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 guide to set it up. Alternatively, download and install
@@ -13,7 +8,7 @@ Git and Node.js with winget.
 
 ```shell
 winget install -e -s winget --id Git.Git
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 24.14.1
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 24.15.0
 ```
 
 Close and reopen the console as the current user,
@@ -37,7 +32,7 @@ git clone --depth 1 --branch v<version> https://github.com/dessant/buster.git
 cd buster
 
 # install dependencies
-npm ci --legacy-peer-deps
+npm ci
 
 # build for Chrome
 npm run build:prod:zip:chrome
