@@ -1,5 +1,6 @@
 ### Guides
 
+- [Managed services](https://github.com/dessant/buster/wiki/Managed-services)
 - [Installing the client app](https://github.com/dessant/buster/wiki/Installing-the-client-app)
 - [Configuring Wit.ai](https://github.com/dessant/buster/wiki/Configuring-Wit.ai)
 - [Configuring IBM Watson Speech to Text](https://github.com/dessant/buster/wiki/Configuring-IBM-Watson-Speech-to-Text)
