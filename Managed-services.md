@@ -11,14 +11,15 @@ attept to solve the challenge using a local service.
 ### Gemini Nano
 
 The extension uses the [Prompt API](https://developer.chrome.com/docs/ai/prompt-api)
-to access the built-in AI model in Chrome.
-
-Visit Settings > System in Chrome and enable On-device AI, if the status
-of local services in the extension's options is `not supported`.
+to access Gemini Nano, a built-in AI model in Chrome.
 
 The model only works on modern devices which support the GPU backend.
-You can learn more about the current state of the installed model
-in `chrome://on-device-internals`.
+Visit Settings > System in Chrome to enable On-device AI. You can learn more
+about the current state of the installed model in `chrome://on-device-internals`.
+
+Chrome automatically downloads the model on first use. The status of the model
+in the extension's options must be `ready to use` to solve challenges
+using the local service.
 
 System requirements:
 * Browser: Chrome 148
@@ -27,6 +28,16 @@ System requirements:
 * Storage: at least 22 GB of free space on the volume that contains
   your Chrome profile
 * GPU: more than 4 GB of VRAM
+
+### Whisper
+
+On resource-constrained devices
+a [lightweight version](https://huggingface.co/Xenova/whisper-tiny)
+of Whisper is used.
+
+Visit the extension's options to download and store the 50 MB model
+in the browser cache. The status of the model must be `ready to use` to solve
+challenges using the local service.
 
 ## Remote services
 
